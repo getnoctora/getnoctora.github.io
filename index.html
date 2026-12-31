@@ -56,7 +56,25 @@
   footer{border-top:1px solid var(--line);padding:30px 0 42px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
   footer a{margin-right:18px}
   footer a:hover{color:var(--text)}
+  .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;overflow:hidden;white-space:nowrap;color:var(--muted);font-weight:700;letter-spacing:.22em;font-size:13px;text-transform:uppercase}
+  .marquee span{margin:0 22px}
+  .marquee b{color:var(--accent)}
+  .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .cat{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4;border:1px solid var(--line)}
+  .cat img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+  .cat:hover img{transform:scale(1.05)}
+  .cat figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 22px 20px;background:linear-gradient(transparent,rgba(5,5,8,.88))}
+  .cat h3{font-size:20px}
+  .cat p{color:#d8d5ce;font-size:14px}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .split img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;border:1px solid var(--line)}
+  .checks{list-style:none;margin-top:22px}
+  .checks li{padding:12px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+  .checks b{color:var(--text)}
   @media(max-width:820px){
+    .cats{grid-template-columns:1fr}
+    .cat{aspect-ratio:4/3}
+    .split{grid-template-columns:1fr}
     .hero{grid-template-columns:1fr;padding:36px 0 56px;gap:36px}
     .grid{grid-template-columns:1fr}
     .list{grid-template-columns:1fr}
@@ -90,6 +108,18 @@
     </div>
   </div>
 
+  <div class="marquee"><span>Hook</span><b>·</b><span>Live test</span><b>·</b><span>Verdict</span><b>·</b><span>Product card</span><b>·</b><span>9:16 ready</span><b>·</b><span>No studio</span><b>·</b><span>Hook</span><b>·</b><span>Live test</span><b>·</b><span>Verdict</span><b>·</b><span>Product card</span></div>
+
+  <section>
+    <h2>Made for products people can see working</h2>
+    <p class="lead">Beauty, home and fashion — if the result shows in five seconds, it belongs on camera.</p>
+    <div class="cats">
+      <figure class="cat"><img src="beauty.jpg" alt="Beauty product photography"><figcaption><h3>Beauty</h3><p>One swipe, visible gloss, honest verdict.</p></figcaption></figure>
+      <figure class="cat"><img src="home.jpg" alt="Home product demonstration"><figcaption><h3>Home</h3><p>The before/after your product page cannot show.</p></figcaption></figure>
+      <figure class="cat"><img src="fashion.jpg" alt="Fashion mirror selfie style video"><figcaption><h3>Fashion</h3><p>GRWM and outfit-transformation energy.</p></figcaption></figure>
+    </div>
+  </section>
+
   <section>
     <h2>How it works</h2>
     <p class="lead">Three steps, all in writing. You approve the script before we produce anything.</p>
@@ -120,6 +150,22 @@
       <div><b>Hook variants</b><span>Same video, different first three seconds — built for ad testing.</span></div>
       <div><b>Ad cuts</b><span>Shorter, punchier versions cut for paid placements.</span></div>
       <div><b>Product photo improvement</b><span>Cleaner, brighter product shots for your store and ads.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="split">
+      <img src="creator.jpg" alt="Creator filming a product video at night">
+      <div>
+        <h2>We work while you sleep.</h2>
+        <p class="lead" style="margin-bottom:0">Send your product tonight. Wake up to a script to approve — then a video built scene by scene, checked frame by frame.</p>
+        <ul class="checks">
+          <li><b>Script first.</b> You approve every line before production.</li>
+          <li><b>One clean test.</b> No exaggerated application, no fake claims.</li>
+          <li><b>Real product, real card.</b> Your packaging and logo added in edit, never garbled by AI.</li>
+          <li><b>Labelled honestly.</b> AI content is marked where platforms require it.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
