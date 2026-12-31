@@ -9,22 +9,22 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--cream:#f6f1e7;--paper:#fbf8f1;--emerald:#0b3d2e;--deep:#06231a;--gold:#c39a5b;--gold2:#e9c49a;--ink:#14231d;--mut:#5c6f66;--line:rgba(11,61,46,.16)}
+:root{--cream:#f4f1ec;--paper:#fbf9f5;--emerald:#1c1a17;--deep:#12100e;--gold:#b08d57;--gold2:#d9bc8a;--ink:#201d19;--mut:#6f6a61;--line:rgba(28,26,23,.16)}
 html{scroll-behavior:smooth}
 body{background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;overflow-x:hidden}
 ::selection{background:var(--emerald);color:var(--cream)}
 .serif{font-family:'Fraunces',Georgia,serif}
-header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:rgba(246,241,231,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:rgba(244,241,236,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .logo{font-family:'Fraunces',serif;font-weight:600;letter-spacing:.38em;font-size:1.02rem;color:var(--emerald)}
 .logo span{color:var(--gold)}
 nav a{color:var(--mut);text-decoration:none;margin-left:28px;font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;position:relative}
 nav a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--gold);transition:.3s}
 nav a:hover{color:var(--emerald)}nav a:hover::after{width:100%}
-.btn{display:inline-block;padding:15px 32px;border-radius:999px;background:var(--emerald);color:var(--cream);font-weight:600;text-decoration:none;font-size:.95rem;transition:.3s;box-shadow:0 14px 34px rgba(11,61,46,.28)}
-.btn:hover{background:var(--deep);transform:translateY(-2px);box-shadow:0 20px 44px rgba(11,61,46,.36)}
-.btn.light{background:transparent;color:var(--emerald);border:1px solid rgba(11,61,46,.4);box-shadow:none}
-.btn.light:hover{border-color:var(--emerald);background:rgba(11,61,46,.06)}
-.hero{min-height:100svh;display:grid;grid-template-columns:1.15fr .85fr;gap:5vw;align-items:center;padding:140px 5vw 80px;background:radial-gradient(900px 520px at 85% 8%,rgba(195,154,91,.22),transparent 60%),radial-gradient(760px 520px at 0% 90%,rgba(11,61,46,.12),transparent 60%),var(--cream)}
+.btn{display:inline-block;padding:15px 32px;border-radius:999px;background:var(--emerald);color:var(--cream);font-weight:600;text-decoration:none;font-size:.95rem;transition:.3s;box-shadow:0 14px 34px rgba(28,26,23,.28)}
+.btn:hover{background:var(--deep);transform:translateY(-2px);box-shadow:0 20px 44px rgba(28,26,23,.36)}
+.btn.light{background:transparent;color:var(--emerald);border:1px solid rgba(28,26,23,.4);box-shadow:none}
+.btn.light:hover{border-color:var(--emerald);background:rgba(28,26,23,.06)}
+.hero{min-height:100svh;display:grid;grid-template-columns:1.15fr .85fr;gap:5vw;align-items:center;padding:140px 5vw 80px;background:radial-gradient(900px 520px at 85% 8%,rgba(176,141,87,.22),transparent 60%),radial-gradient(760px 520px at 0% 90%,rgba(28,26,23,.12),transparent 60%),var(--cream)}
 .kicker{display:inline-flex;align-items:center;gap:12px;color:var(--emerald);letter-spacing:.3em;font-size:.7rem;font-weight:700;text-transform:uppercase}
 .kicker::before{content:'';width:38px;height:1px;background:var(--gold)}
 h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(3rem,7.4vw,6.4rem);line-height:1.02;letter-spacing:-.015em;color:var(--emerald);margin:24px 0 22px}
@@ -35,9 +35,9 @@ h1 em{font-style:italic;font-weight:500;color:var(--gold)}
 .hero-meta b{font-family:'Fraunces',serif;font-size:1.7rem;color:var(--emerald);display:block}
 .hero-meta span{color:var(--mut);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
 .hero-media{position:relative}
-.hero-media .frame{border-radius:28px;overflow:hidden;box-shadow:0 44px 90px rgba(6,35,26,.35);border:6px solid #fff;transform:rotate(1.6deg)}
+.hero-media .frame{border-radius:28px;overflow:hidden;box-shadow:0 44px 90px rgba(18,16,14,.35);border:6px solid #fff;transform:rotate(1.6deg)}
 .hero-media video{width:100%;aspect-ratio:9/13;object-fit:cover;display:block}
-.hero-media .badge{position:absolute;left:-22px;bottom:34px;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 24px 50px rgba(6,35,26,.22);transform:rotate(-2deg)}
+.hero-media .badge{position:absolute;left:-22px;bottom:34px;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 24px 50px rgba(18,16,14,.22);transform:rotate(-2deg)}
 .badge b{color:var(--emerald);font-family:'Fraunces',serif;font-size:1.15rem;display:block}
 .badge span{color:var(--mut);font-size:.8rem}
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:120px}nav{display:none}.hero-media{max-width:420px}}
@@ -50,14 +50,14 @@ section{padding:110px 5vw}
 .sec-head em{font-style:italic;color:var(--gold);font-weight:500}
 .sec-sub{color:var(--mut);max-width:640px;line-height:1.7;font-size:1.05rem;margin-bottom:54px}
 .strip{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-.strip figure{border-radius:20px;overflow:hidden;position:relative;box-shadow:0 20px 44px rgba(6,35,26,.18)}
+.strip figure{border-radius:20px;overflow:hidden;position:relative;box-shadow:0 20px 44px rgba(18,16,14,.18)}
 .strip video{width:100%;aspect-ratio:9/14;object-fit:cover;display:block;transition:.5s}
 .strip figure:hover video{transform:scale(1.05)}
 .strip figcaption{position:absolute;left:12px;bottom:12px;background:rgba(251,248,241,.92);color:var(--emerald);font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
 @media(max-width:900px){.strip{grid-template-columns:repeat(2,1fr)}.strip figure:last-child{display:none}}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:26px;overflow:hidden;transition:.35s}
-.card:hover{transform:translateY(-8px);box-shadow:0 34px 70px rgba(6,35,26,.18)}
+.card:hover{transform:translateY(-8px);box-shadow:0 34px 70px rgba(18,16,14,.18)}
 .card .img{overflow:hidden}.card img{width:100%;height:320px;object-fit:cover;display:block;transition:.6s}
 .card:hover img{transform:scale(1.06)}
 .card .body{padding:28px}
@@ -65,26 +65,26 @@ section{padding:110px 5vw}
 .card h3{font-family:'Fraunces',serif;font-size:1.5rem;color:var(--emerald);margin:10px 0 10px}
 .card p{color:var(--mut);line-height:1.65}
 .dark{background:var(--deep);color:var(--cream);border-radius:44px;margin:0 2vw;padding:100px 5vw;position:relative;overflow:hidden}
-.dark::before{content:'';position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(195,154,91,.32),transparent 65%);top:-220px;right:-160px}
-.dark .sec-head{color:var(--cream)}.dark .sec-sub{color:#b9d2c6}
+.dark::before{content:'';position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(176,141,87,.32),transparent 65%);top:-220px;right:-160px}
+.dark .sec-head{color:var(--cream)}.dark .sec-sub{color:#cfc8ba}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;position:relative}
 .step{border:1px solid rgba(233,196,154,.28);border-radius:24px;padding:34px;background:rgba(251,248,241,.04);transition:.3s}
 .step:hover{background:rgba(251,248,241,.09);transform:translateY(-5px)}
 .step .num{font-family:'Fraunces',serif;font-style:italic;font-size:2.6rem;color:var(--gold2)}
 .step h3{font-family:'Fraunces',serif;font-size:1.4rem;margin:14px 0 10px}
-.step p{color:#b9d2c6;line-height:1.7}
+.step p{color:#cfc8ba;line-height:1.7}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
-.split .ph{border-radius:28px;overflow:hidden;box-shadow:0 36px 80px rgba(6,35,26,.26)}
+.split .ph{border-radius:28px;overflow:hidden;box-shadow:0 36px 80px rgba(18,16,14,.26)}
 .split img{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:900px){.split{grid-template-columns:1fr}}
 .faq details{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin-bottom:14px;transition:.3s}
-.faq details[open]{border-color:rgba(195,154,91,.6);box-shadow:0 18px 40px rgba(6,35,26,.1)}
+.faq details[open]{border-color:rgba(176,141,87,.6);box-shadow:0 18px 40px rgba(18,16,14,.1)}
 .faq summary{cursor:pointer;font-weight:600;color:var(--emerald);font-size:1.05rem;list-style:none}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:'+';float:right;color:var(--gold);font-size:1.3rem;line-height:1}
 .faq details[open] summary::after{content:'–'}
 .faq p{color:var(--mut);line-height:1.7;margin-top:14px}
-.cta{text-align:center;padding:130px 5vw;background:radial-gradient(700px 400px at 50% 0%,rgba(195,154,91,.24),transparent 65%)}
+.cta{text-align:center;padding:130px 5vw;background:radial-gradient(700px 400px at 50% 0%,rgba(176,141,87,.24),transparent 65%)}
 .cta h2{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(2.6rem,6.4vw,5.2rem);color:var(--emerald);line-height:1.05}
 .cta h2 em{font-style:italic;color:var(--gold);font-weight:500}
 .cta p{color:var(--mut);margin:22px auto 38px;max-width:540px;line-height:1.7}
@@ -134,7 +134,7 @@ footer a:hover{color:var(--emerald)}
   <p class="sec-sub reveal">Short, honest, scroll-stopping cuts — built scene by scene around your product, with the face your customers would actually stop for.</p>
   <div class="strip">
     <figure class="reveal"><video src="clip1.mp4" autoplay muted loop playsinline></video><figcaption>No crew</figcaption></figure>
-    <figure class="reveal"><video src="clip2.mp4" autoplay muted loop playsinline></video><figcaption>The spec</figcaption></figure>
+    <figure class="reveal"><img src="studio.jpg" alt="Noctora studio" style="width:100%;aspect-ratio:9/14;object-fit:cover;display:block"><figcaption>The studio</figcaption></figure>
     <figure class="reveal"><video src="clip5.mp4" autoplay muted loop playsinline></video><figcaption>Live test</figcaption></figure>
     <figure class="reveal"><video src="clip3.mp4" autoplay muted loop playsinline></video><figcaption>The result</figcaption></figure>
     <figure class="reveal"><video src="clip4.mp4" autoplay muted loop playsinline></video><figcaption>DM "VIDEO"</figcaption></figure>
@@ -165,7 +165,7 @@ footer a:hover{color:var(--emerald)}
 
 <section>
   <div class="split">
-    <div class="ph reveal"><img src="creator.jpg" alt="Creator filming at night"></div>
+    <div class="ph reveal"><img src="studio.jpg" alt="Noctora emerald studio"></div>
     <div class="reveal">
       <div class="sec-kicker">The night studio</div>
       <h2 class="sec-head">We work while <em>you sleep</em></h2>
